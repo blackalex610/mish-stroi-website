@@ -24,7 +24,6 @@ import image23 from '../../videos/viber_image_2026-08-01_21-38-04-916.jpg';
 import image24 from '../../videos/viber_image_2026-08-01_21-38-05-036.jpg';
 import image25 from '../../videos/viber_image_2026-08-01_21-38-05-096.jpg';
 import image26 from '../../videos/viber_image_2026-08-01_21-38-05-153.jpg';
-import video from '../../videos/0-02-05-1dfc182105f522162b18dfb7b699cb5a18a3580008c01747642d978dcd361c69_e317a597bef9afb2.mp4';
 
 export type GalleryMediaType = 'image' | 'video';
 
@@ -54,13 +53,4 @@ export const MEDIA_GALLERY: GalleryMediaItem[] = [
     keywords: ['покрив', 'ремонт', 'строителство', 'Стара Загора'],
     orientation: index % 2 === 0 ? 'portrait' as const : 'landscape' as const,
   })),
-  {
-    id: 'object-video',
-    type: 'video',
-    src: video,
-    alt: 'Видео от реализиран покривен обект',
-    title: 'Видео от обект',
-    keywords: ['видео', 'покрив', 'ремонт', 'обект', 'Стара Загора'],
-    orientation: 'landscape',
-  },
 ];

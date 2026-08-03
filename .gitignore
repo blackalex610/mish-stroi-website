@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Cache / plugin folders (token blowup risk)
+.impeccable/
+.superpowers/
+.playwright-mcp/
+.cache/
+videos/

@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  :root { color-scheme: light; --header-offset: 88px; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; overflow-x: hidden; background: #f1eee8; font-family: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  h1, h2, h3, h4, h5, h6 { font-family: 'Syne', 'Manrope', system-ui, sans-serif; }
+  *, *::before, *::after { box-sizing: border-box; }
+}
+
+@layer utilities {
+  .font-montserrat { font-family: 'Syne', 'Manrope', system-ui, sans-serif; }
+  .chapter { scroll-margin-top: var(--header-offset); }
+  .hero-chapter, .gallery-chapter, .trust-chapter { min-height: 100svh; }
+  .hero-drift { animation: hero-drift 7s ease-in-out infinite; }
+  @keyframes hero-drift { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #182326; }
+::-webkit-scrollbar-thumb { background: #e87538; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #f18a50; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
+
+@media (max-width: 767px) {
+  :root { --header-offset: 76px; }
+  .gallery-chapter, .trust-chapter { min-height: auto; }
+}
